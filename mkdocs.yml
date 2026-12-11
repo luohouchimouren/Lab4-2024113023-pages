@@ -1,0 +1,11 @@
+site_name: 2024113023 的个人主页
+site_url: https://luohouchimouren.github.io/Lab4-2024113023-pages/
+
+theme:
+  name: material
+  language: zh
+
+nav:
+  - 首页: index.md
+  - 项目经历: projects.md
+  - 学习经历: research.md
